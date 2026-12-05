@@ -125,57 +125,57 @@
   ],
   "nogi_blog": [
     {
+      "title": "みつけた",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105069?ima=5234&cd=MEMBER",
+      "date": "2026.12.05 21:30"
+    },
+    {
+      "title": "お知らせです",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105068?ima=5234&cd=MEMBER",
+      "date": "2026.12.05 19:16"
+    },
+    {
       "title": "これからも一緒に",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105067?ima=3022&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105067?ima=5234&cd=MEMBER",
       "date": "2026.12.04 19:37"
     },
     {
       "title": "一度好きになった人",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105066?ima=3022&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105066?ima=5234&cd=MEMBER",
       "date": "2026.12.04 19:27"
     },
     {
       "title": "4期生8周年✨ 金川紗耶",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105052?ima=3022&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105052?ima=5234&cd=MEMBER",
       "date": "2026.12.03 22:55"
     },
     {
       "title": "儚い夢",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105065?ima=3022&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105065?ima=5234&cd=MEMBER",
       "date": "2026.12.03 21:39"
     },
     {
       "title": "8周年",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105051?ima=3022&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105051?ima=5234&cd=MEMBER",
       "date": "2026.12.03 13:10"
     },
     {
       "title": "君ロス",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105050?ima=3022&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105050?ima=5234&cd=MEMBER",
       "date": "2026.12.02 21:10"
     },
     {
       "title": "夕焼けの色を教えたくなるのは 川﨑桜",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105049?ima=3022&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105049?ima=5234&cd=MEMBER",
       "date": "2026.12.02 20:56"
     },
     {
       "title": "君ロス",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105048?ima=3022&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105048?ima=5234&cd=MEMBER",
       "date": "2026.12.02 17:31"
-    },
-    {
-      "title": "そこにいたはずの誰かの影",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105044?ima=3022&cd=MEMBER",
-      "date": "2026.12.02 16:54"
-    },
-    {
-      "title": "12月生まれの皆さんおめでとうございます！ #君ロス #hinadaniblog #岡本姫奈 #紅葉",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105043?ima=3022&cd=MEMBER",
-      "date": "2026.12.02 15:51"
     }
   ],
-  "updated_at": "2026-12-05 12:30",
+  "updated_at": "2026-12-06 02:52",
   "_errors": {
     "note_featured": "403 Client Error: Forbidden for url: https://note.com/api/v3/searches?context=note&q=AI&size=5&start=0"
   }
