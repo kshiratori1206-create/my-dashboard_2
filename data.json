@@ -98,84 +98,84 @@
   "note_featured": [],
   "note_hashtags": [
     {
-      "title": "#AI（1,008,036記事）",
+      "title": "#AI（1,011,621記事）",
       "link": "https://note.com/hashtags/AI",
       "date": ""
     },
     {
-      "title": "#生成AI（641,857記事）",
+      "title": "#生成AI（645,888記事）",
       "link": "https://note.com/hashtags/生成AI",
       "date": ""
     },
     {
-      "title": "#ChatGPT（593,228記事）",
+      "title": "#ChatGPT（595,836記事）",
       "link": "https://note.com/hashtags/ChatGPT",
       "date": ""
     },
     {
-      "title": "#プロジェクトマネジメント（21,674記事）",
+      "title": "#プロジェクトマネジメント（21,730記事）",
       "link": "https://note.com/hashtags/プロジェクトマネジメント",
       "date": ""
     },
     {
-      "title": "#仕事（1,214,903記事）",
+      "title": "#仕事（1,216,675記事）",
       "link": "https://note.com/hashtags/仕事",
       "date": ""
     }
   ],
   "nogi_blog": [
     {
+      "title": "心の柔らかい場所",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105081?ima=5530&cd=MEMBER",
+      "date": "2026.12.10 19:18"
+    },
+    {
+      "title": "あーやサンタからのプレゼントです #週刊少年チャンピオン",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105082?ima=5530&cd=MEMBER",
+      "date": "2026.12.10 18:30"
+    },
+    {
       "title": "一度好きになった人",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105078?ima=5843&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105078?ima=5530&cd=MEMBER",
       "date": "2026.12.09 19:20"
     },
     {
       "title": "やっぱり好きになる",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105080?ima=5843&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105080?ima=5530&cd=MEMBER",
       "date": "2026.12.09 18:38"
     },
     {
       "title": "二面性",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105079?ima=5843&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105079?ima=5530&cd=MEMBER",
       "date": "2026.12.09 17:01"
     },
     {
       "title": "あなたを笑顔にしたい",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105077?ima=5843&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105077?ima=5530&cd=MEMBER",
       "date": "2026.12.08 22:07"
     },
     {
       "title": "話し足りない",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105076?ima=5843&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105076?ima=5530&cd=MEMBER",
       "date": "2026.12.08 21:40"
     },
     {
       "title": "きっとどこかで同じ空を見てる",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105074?ima=5843&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105074?ima=5530&cd=MEMBER",
       "date": "2026.12.07 21:22"
     },
     {
       "title": "メモリー",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105073?ima=5843&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105073?ima=5530&cd=MEMBER",
       "date": "2026.12.07 18:53"
     },
     {
       "title": "お知らせ💐 #hinadaniblog @hinabook_1st",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105072?ima=5843&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105072?ima=5530&cd=MEMBER",
       "date": "2026.12.07 17:07"
-    },
-    {
-      "title": "まだ見ぬ景色へ",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105071?ima=5843&cd=MEMBER",
-      "date": "2026.12.06 20:44"
-    },
-    {
-      "title": "あの頃に想いを馳せて",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105070?ima=5843&cd=MEMBER",
-      "date": "2026.12.06 20:42"
     }
   ],
-  "updated_at": "2026-12-10 08:58",
+  "updated_at": "2026-12-11 02:56",
   "_errors": {
     "note_featured": "403 Client Error: Forbidden for url: https://note.com/api/v3/searches?context=note&q=AI&size=5&start=0"
   }
