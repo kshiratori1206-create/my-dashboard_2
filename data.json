@@ -98,84 +98,84 @@
   "note_featured": [],
   "note_hashtags": [
     {
-      "title": "#AI（1,114,081記事）",
+      "title": "#AI（1,118,021記事）",
       "link": "https://note.com/hashtags/AI",
       "date": ""
     },
     {
-      "title": "#生成AI（745,280記事）",
+      "title": "#生成AI（750,087記事）",
       "link": "https://note.com/hashtags/生成AI",
       "date": ""
     },
     {
-      "title": "#ChatGPT（667,657記事）",
+      "title": "#ChatGPT（671,111記事）",
       "link": "https://note.com/hashtags/ChatGPT",
       "date": ""
     },
     {
-      "title": "#プロジェクトマネジメント（23,078記事）",
+      "title": "#プロジェクトマネジメント（23,186記事）",
       "link": "https://note.com/hashtags/プロジェクトマネジメント",
       "date": ""
     },
     {
-      "title": "#仕事（1,260,040記事）",
+      "title": "#仕事（1,261,919記事）",
       "link": "https://note.com/hashtags/仕事",
       "date": ""
     }
   ],
   "nogi_blog": [
     {
+      "title": "僕のこと､知ってる?",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105100?ima=1307&cd=MEMBER",
+      "date": "2026.12.21 19:46"
+    },
+    {
       "title": "見逃さない",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105099?ima=2137&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105099?ima=1307&cd=MEMBER",
       "date": "2026.12.21 19:07"
     },
     {
       "title": "ありがとうございました！日本武道館4DAYS",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105097?ima=2137&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105097?ima=1307&cd=MEMBER",
       "date": "2026.12.20 20:11"
     },
     {
       "title": "張り切って 飛び込んでゆこう",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105096?ima=2137&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105096?ima=1307&cd=MEMBER",
       "date": "2026.12.20 19:43"
     },
     {
       "title": "答え",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105095?ima=2137&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105095?ima=1307&cd=MEMBER",
       "date": "2026.12.20 19:37"
     },
     {
       "title": "いつだって「かわいい」は私たちを救う",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105094?ima=2137&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105094?ima=1307&cd=MEMBER",
       "date": "2026.12.19 16:10"
     },
     {
       "title": "お誕生日でした！ #hinadaniblog",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105093?ima=2137&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105093?ima=1307&cd=MEMBER",
       "date": "2026.12.17 23:33"
     },
     {
       "title": "43rd アンダーライブよろしくお願いします！",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105092?ima=2137&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105092?ima=1307&cd=MEMBER",
       "date": "2026.12.17 18:03"
     },
     {
       "title": "EX大衆さんよろしくお願いいたします‪🏍♥",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105091?ima=2137&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105091?ima=1307&cd=MEMBER",
       "date": "2026.12.16 18:12"
     },
     {
       "title": "駆け抜ける",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105088?ima=2137&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105088?ima=1307&cd=MEMBER",
       "date": "2026.12.15 18:48"
-    },
-    {
-      "title": "編集",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105087?ima=2137&cd=MEMBER",
-      "date": "2026.12.14 21:18"
     }
   ],
-  "updated_at": "2026-12-21 19:21",
+  "updated_at": "2026-12-22 12:13",
   "_errors": {
     "note_featured": "403 Client Error: Forbidden for url: https://note.com/api/v3/searches?context=note&q=AI&size=5&start=0"
   }
