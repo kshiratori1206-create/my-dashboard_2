@@ -98,84 +98,84 @@
   "note_featured": [],
   "note_hashtags": [
     {
-      "title": "#AI（1,135,735記事）",
+      "title": "#AI（1,140,164記事）",
       "link": "https://note.com/hashtags/AI",
       "date": ""
     },
     {
-      "title": "#生成AI（770,273記事）",
+      "title": "#生成AI（775,093記事）",
       "link": "https://note.com/hashtags/生成AI",
       "date": ""
     },
     {
-      "title": "#ChatGPT（684,059記事）",
+      "title": "#ChatGPT（687,202記事）",
       "link": "https://note.com/hashtags/ChatGPT",
       "date": ""
     },
     {
-      "title": "#プロジェクトマネジメント（23,415記事）",
+      "title": "#プロジェクトマネジメント（23,464記事）",
       "link": "https://note.com/hashtags/プロジェクトマネジメント",
       "date": ""
     },
     {
-      "title": "#仕事（1,269,152記事）",
+      "title": "#仕事（1,270,812記事）",
       "link": "https://note.com/hashtags/仕事",
       "date": ""
     }
   ],
   "nogi_blog": [
     {
+      "title": "君と私のカレンダー",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105120?ima=1937&cd=MEMBER",
+      "date": "2026.12.26 19:57"
+    },
+    {
+      "title": "なおサンタ遅刻しちゃった🎅🏻🎄.*",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105119?ima=1937&cd=MEMBER",
+      "date": "2026.12.26 19:11"
+    },
+    {
       "title": "一日遅れのメリークリスマス",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105118?ima=4049&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105118?ima=1937&cd=MEMBER",
       "date": "2026.12.26 18:39"
     },
     {
       "title": "宝箱",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105117?ima=4049&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105117?ima=1937&cd=MEMBER",
       "date": "2026.12.26 14:18"
     },
     {
       "title": "メリークリスマス🎄 金川紗耶",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105113?ima=4049&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105113?ima=1937&cd=MEMBER",
       "date": "2026.12.25 22:30"
     },
     {
       "title": "森平麗心さんタ",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105116?ima=4049&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105116?ima=1937&cd=MEMBER",
       "date": "2026.12.25 22:04"
     },
     {
       "title": "めりくり♡",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105115?ima=4049&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105115?ima=1937&cd=MEMBER",
       "date": "2026.12.25 21:54"
     },
     {
       "title": "メリークリスマス！",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105114?ima=4049&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105114?ima=1937&cd=MEMBER",
       "date": "2026.12.25 21:13"
     },
     {
       "title": "君のプレゼントになれるかな",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105112?ima=4049&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105112?ima=1937&cd=MEMBER",
       "date": "2026.12.25 16:13"
     },
     {
       "title": "ねがいごと",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105111?ima=4049&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105111?ima=1937&cd=MEMBER",
       "date": "2026.12.25 15:49"
-    },
-    {
-      "title": "はじまるよ！",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105110?ima=4049&cd=MEMBER",
-      "date": "2026.12.24 19:17"
-    },
-    {
-      "title": "サンタさんより",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105103?ima=4049&cd=MEMBER",
-      "date": "2026.12.23 21:33"
     }
   ],
-  "updated_at": "2026-12-26 18:40",
+  "updated_at": "2026-12-27 10:19",
   "_errors": {
     "note_featured": "403 Client Error: Forbidden for url: https://note.com/api/v3/searches?context=note&q=AI&size=5&start=0"
   }
