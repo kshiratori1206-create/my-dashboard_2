@@ -98,84 +98,84 @@
   "note_featured": [],
   "note_hashtags": [
     {
-      "title": "#AI（1,158,010記事）",
+      "title": "#AI（1,162,878記事）",
       "link": "https://note.com/hashtags/AI",
       "date": ""
     },
     {
-      "title": "#生成AI（796,065記事）",
+      "title": "#生成AI（801,405記事）",
       "link": "https://note.com/hashtags/生成AI",
       "date": ""
     },
     {
-      "title": "#ChatGPT（701,207記事）",
+      "title": "#ChatGPT（704,420記事）",
       "link": "https://note.com/hashtags/ChatGPT",
       "date": ""
     },
     {
-      "title": "#プロジェクトマネジメント（23,715記事）",
+      "title": "#プロジェクトマネジメント（23,765記事）",
       "link": "https://note.com/hashtags/プロジェクトマネジメント",
       "date": ""
     },
     {
-      "title": "#仕事（1,277,739記事）",
+      "title": "#仕事（1,279,793記事）",
       "link": "https://note.com/hashtags/仕事",
       "date": ""
     }
   ],
   "nogi_blog": [
     {
+      "title": "2026年、本当に楽しかったです✨",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105149?ima=3427&cd=MEMBER",
+      "date": "2026.12.31 23:57"
+    },
+    {
+      "title": "大好きなみんなへ",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105148?ima=3427&cd=MEMBER",
+      "date": "2026.12.31 23:47"
+    },
+    {
+      "title": "2026最後の日",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105147?ima=3427&cd=MEMBER",
+      "date": "2026.12.31 23:25"
+    },
+    {
+      "title": "2026年、ありがとうございました！",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105146?ima=3427&cd=MEMBER",
+      "date": "2026.12.31 22:46"
+    },
+    {
+      "title": "今年のあなたに花束を！",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105145?ima=3427&cd=MEMBER",
+      "date": "2026.12.31 22:38"
+    },
+    {
+      "title": "年越ひなのです",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105144?ima=3427&cd=MEMBER",
+      "date": "2026.12.31 22:18"
+    },
+    {
+      "title": "いざ！！シンクロニシティ！！！",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105137?ima=3427&cd=MEMBER",
+      "date": "2026.12.31 19:40"
+    },
+    {
       "title": "まだ、終わらない。",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105143?ima=2959&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105143?ima=3427&cd=MEMBER",
       "date": "2026.12.31 18:27"
     },
     {
       "title": "また泣いちゃった。",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105142?ima=2959&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105142?ima=3427&cd=MEMBER",
       "date": "2026.12.31 18:27"
     },
     {
       "title": "今年もお疲れ様でした",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105141?ima=2959&cd=MEMBER",
+      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105141?ima=3427&cd=MEMBER",
       "date": "2026.12.31 17:16"
-    },
-    {
-      "title": "種まきと収穫2026",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105140?ima=2959&cd=MEMBER",
-      "date": "2026.12.31 17:11"
-    },
-    {
-      "title": "年の瀬一ノ瀬",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105139?ima=2959&cd=MEMBER",
-      "date": "2026.12.31 16:57"
-    },
-    {
-      "title": "明るい方へ、光の方へ",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105138?ima=2959&cd=MEMBER",
-      "date": "2026.12.31 16:45"
-    },
-    {
-      "title": "感謝🪽 川﨑桜",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105136?ima=2959&cd=MEMBER",
-      "date": "2026.12.31 16:13"
-    },
-    {
-      "title": "この日々に、幸あれ",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105135?ima=2959&cd=MEMBER",
-      "date": "2026.12.31 16:09"
-    },
-    {
-      "title": "パカラッとうまく駆けまして",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105134?ima=2959&cd=MEMBER",
-      "date": "2026.12.31 15:48"
-    },
-    {
-      "title": "愛が咲く",
-      "link": "https://www.nogizaka46.com/s/n46/diary/detail/105133?ima=2959&cd=MEMBER",
-      "date": "2026.12.31 15:40"
     }
   ],
-  "updated_at": "2026-12-31 19:30",
+  "updated_at": "2027-01-01 11:34",
   "_errors": {
     "note_featured": "403 Client Error: Forbidden for url: https://note.com/api/v3/searches?context=note&q=AI&size=5&start=0"
   }
